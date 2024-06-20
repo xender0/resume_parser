@@ -1,0 +1,14 @@
+# Secrets — real API key lives here, never commit it
+config.yaml
+
+# Uploaded resumes contain third-party personal data
+uploaded_resumes/*
+!uploaded_resumes/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE
+.idea/
