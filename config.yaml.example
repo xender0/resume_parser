@@ -1,0 +1,2 @@
+# Copy to config.yaml and paste your own key. config.yaml is gitignored.
+OPENAI_API_KEY: "sk-proj-..."
